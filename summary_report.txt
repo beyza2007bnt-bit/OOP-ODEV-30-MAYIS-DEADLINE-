@@ -1,0 +1,6 @@
+FINAL ANALYSIS REPORT
+Total Frames Analysed: 532
+Stable Frames: 513
+Moderate Motion Frames: 19
+High Risk Frames: 0
+Average Risk Score: 11.3421
